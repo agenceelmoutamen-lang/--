@@ -1,0 +1,21 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "agenceelmoutamen13",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "run_worker_first": ["/api/*"]
+  },
+  "d1_databases": [
+    { "binding": "DB", "database_name": "mtm-db", "database_id": "5e091203-a845-4eef-837f-2d442c591fb4", "migrations_dir": "migrations" }
+  ],
+  "r2_buckets": [
+    { "binding": "FILES", "bucket_name": "mtm-files" }
+  ],
+  "vars": {
+    "ADMIN_EMAIL": "agenceelmoutamen@gmail.com",
+    "GOOGLE_CLIENT_ID": "ضع_هنا_Client_ID_من_Google"
+  }
+}
